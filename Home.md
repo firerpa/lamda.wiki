@@ -1,1 +1,1 @@
-Welcome to the lamda wiki!
+API及使用文档：https://device-farm.com/doc/pages/Home.html
